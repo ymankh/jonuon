@@ -4,11 +4,11 @@ url = "https://pypi.org/simple"
 verify_ssl = true
 
 [dev-packages]
-pylint = "*"
+pylint = "~=4.1.5"
 rope = "*"
 autopep8 = "*"
 
 [packages]
 
 [requires]
-python_version = "3.8"
+python_version = "3.13"
